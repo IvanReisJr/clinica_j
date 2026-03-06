@@ -1,0 +1,9 @@
+# Pastas ignoradas na raiz do projeto
+clinica/
+venv/
+.agent/
+**/.env
+**/.env.*
+**/node_modules/
+**/__pycache__/
+**/.pytest_cache/
